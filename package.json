@@ -1,0 +1,16 @@
+{
+  "name": "ml-stalk",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Mobile Legends: Bang Bang (MLBB) account lookup & full profile stalker (CLI + Web UI) powered by Bun.",
+  "type": "module",
+  "scripts": {
+    "web": "bun src/web.ts",
+    "stalk": "bun src/cli.ts stalk",
+    "search": "bun src/cli.ts search",
+    "extract-auth": "bun src/cli.ts extract-auth"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  }
+}

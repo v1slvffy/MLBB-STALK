@@ -1,0 +1,13 @@
+# Sensitive local auth & packet captures
+.mlbb-auth.json
+*.pcap
+*.pcapng
+captures/*.pcap
+captures/*.pcapng
+captures/*.csv
+
+# Local dumps & temporary files
+[0-9]*.json
+*.log
+.DS_Store
+node_modules/
